@@ -42,7 +42,7 @@ The app uses **HTML, CSS, and JavaScript**, and integrates the following APIs:
 ## 📸 Output Results
 
 ### 1️⃣ Homepage
-![Homepage](result.png)  
+![Homepage](result1.png)  
 *Displays city cards with descriptions and “Explore More” buttons.*
 
 ### 2️⃣ Weather Search
