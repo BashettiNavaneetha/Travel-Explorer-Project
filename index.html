@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Destinations</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>🌎Travel Explorer</h1>
+
+    <!-- Search bar for weather -->
+    <input type="text" id="search" placeholder="Enter city for weather...">
+    <button onclick="getWeather()"
+    >Check Weather</button>
+    <p id="weather-result"></p>
+  </header>
+
+  <div class="places-container">
+    <!-- Your city cards -->
+    <div class="card">
+      <h3>Delhi</h3>
+      <p>Delhi, the capital city of India, is renowned for its historic monuments like the Red Fort, India Gate, and Qutub Minar, vibrant markets and street food, rich Mughal heritage, and a bustling lifestyle that beautifully blends tradition with modernity.</p>
+      <button onclick="exploreCity('Delhi')">Explore More</button>
+    </div>
+    <div class="card">
+      <h3>Jaipur</h3>
+      <p>Jaipur, also known as the Pink City, is famous for its majestic forts like Amber Fort and Nahargarh Fort, iconic landmarks such as Hawa Mahal and City Palace, vibrant bazaars filled with handicrafts and jewelry, rich Rajasthani cuisine, and its colorful cultural heritage that attracts visitors from all over the world.</p>
+      <button onclick="exploreCity('Jaipur')">Explore More</button>
+    </div>
+    <div class="card">
+      <h3>Hyderabad</h3>
+      <p>Hyderabad, the capital city of Telangana, is known as the City of Pearls for its historic trade in pearls and gemstones. It beautifully blends modern IT hubs with rich cultural heritage, featuring iconic landmarks like the Charminar, Golconda Fort, and Hussain Sagar Lake. The city is famous for its Hyderabadi Biryani, bustling bazaars, and vibrant festivals.</p>
+      <button onclick="exploreCity('Hyderabad')">Explore More</button>
+    </div>
+    <div class="card">
+      <h3>Mumbai</h3>
+      <p>Mumbai, the bustling financial capital of India, is famous for Bollywood, the Gateway of India, Marine Drive, lively street food, colonial architecture, and a vibrant nightlife that never sleeps.</p>
+      <button onclick="exploreCity('Mumbai')">Explore More</button>
+    </div>
+    <div class="card">
+      <h3>Bangalore (Karnataka)</h3>
+      <p>Bangalore, the Silicon Valley of India, is known for its thriving IT hubs, pleasant weather, lush gardens, modern cafes, vibrant nightlife, and a cosmopolitan culture that blends tradition with innovation</p>
+      <button onclick="exploreCity('Bangalore')">Explore More</button>
+    </div>
+    <div class="card">
+      <h3>Chennai (Tamilnadu)</h3>
+      <p>Chennai, a cultural hub of South India, is renowned for its rich traditions, classical music and dance, historic temples, Marina Beach, and flavorful South Indian cuisine.</p>
+      <button onclick="exploreCity('Chennai')">Explore More</button>
+    </div>
+    <div class="card">
+      <h3>Kolkata (West Bengal)</h3>
+      <p>Kolkata, the cultural capital of India, is renowned for its literary and artistic heritage, vibrant festivals, colonial-era architecture, bustling markets, and rich Bengali cuisine.</p>
+      <button onclick="exploreCity('Kolkata')">Explore More</button>
+    </div>
+    <div class="card">
+      <h3>Udaipur (Rajasthan)</h3>
+      <p>Udaipur, the City of Lakes, is renowned for its royal heritage, majestic palaces, serene lakes, romantic landscapes, and rich Rajasthani culture that enchants visitors from around the world.</p>
+      <button onclick="exploreCity('Udaipur')">Explore More</button>
+    </div>
+    <!-- Add other cards as needed -->
+  </div>
+
+  <script>
+    // Function to store selected city and navigate
+    function exploreCity(city) {
+      localStorage.setItem("selectedCity", city);
+      window.location.href = "place.html";
+    }
+
+    // Weather function
+    const apiKey = "4ad8b1a1afd2f9fa7da94ec54826b219"; // 
+
+    function getWeather() {
+      const city = document.getElementById('search').value.trim();
+      const result = document.getElementById('weather-result');
+
+      if(city === "") {
+        result.textContent = "Please enter a city name.";
+        return;
+      }
+
+      
+      fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${apiKey}`)
+        .then(response => {
+          if(!response.ok) throw new Error("City not found");
+          return response.json();
+        })
+        .then(data => {
+          const temp = data.main.temp;
+          const condition = data.weather[0].description;
+          const icon = `http://openweathermap.org/img/wn/${data.weather[0].icon}.png`;
+
+          result.innerHTML = `
+            Weather in <strong>${city}</strong>: ${temp}°C, ${condition} 
+            <img src="${icon}" alt="${condition}" style="vertical-align:middle">
+          `;
+        })
+        .catch(err => {
+          result.textContent = "City not found. Please enter a valid city.";
+        });
+    }
+  </script>
+</body>
+</html>

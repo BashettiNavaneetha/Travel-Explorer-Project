@@ -1,0 +1,325 @@
+{
+  "Delhi": {
+    "famousPlaces": [
+      {
+        "name": "Red Fort",
+        "image": "https://source.unsplash.com/300x200/?redfort,delhi",
+        "EstimatedcostFromStation": "₹50 - ₹200",
+        "weatherLocation": "Delhi, India"
+      },
+      {
+        "name": "India Gate",
+        "image": "https://source.unsplash.com/300x200/?indiagate,delhi",
+        "EstimatedcostFromStation": "₹50 - ₹150",
+        "weatherLocation": "Delhi, India"
+      },
+      {
+        "name": "Qutub Minar",
+        "image": "https://source.unsplash.com/300x200/?qutubminar+delhi",
+        "EstimatedcostFromStation": "₹30 - ₹120",
+        "weatherLocation": "Delhi, India"
+      },
+      {
+        "name": "Lotus Temple",
+        "image": "https://source.unsplash.com/300x200/?lotustemple+delhi",
+        "EstimatedcostFromStation": "₹20 - ₹100",
+        "weatherLocation": "Delhi, India"
+      },
+      {
+        "name": "Humayun's Tomb",
+        "image": "https://source.unsplash.com/300x200/?humayunstomb+delhi",
+        "EstimatedcostFromStation": "₹40 - ₹150",
+        "weatherLocation": "Delhi, India"
+      },
+      {
+        "name": "Connaught Place",
+        "image": "https://source.unsplash.com/300x200/?connaughtplace+delhi",
+        "EstimatedcostFromStation": "₹10 - ₹50",
+        "weatherLocation": "Delhi, India"
+      }
+    ]
+  },
+  "Jaipur": {
+    "famousPlaces": [
+      {
+        "name": "Amber Fort",
+        "image": "https://source.unsplash.com/300x200/?amberfort,jaipur",
+        "EstimatedcostFromStation": "₹100 - ₹300",
+        "weatherLocation": "Jaipur, India"
+      },
+      {
+        "name": "City Palace",
+        "image": "https://source.unsplash.com/300x200/?citypalace,jaipur",
+        "EstimatedcostFromStation": "₹100 - ₹400",
+        "weatherLocation": "Jaipur, India"
+      },
+       {
+        "name": "Hawa Mahal",
+        "image": "https://source.unsplash.com/300x200/?hawamahal+jaipur",
+        "EstimatedcostFromStation": "₹50 - ₹200",
+        "weatherLocation": "Jaipur, India"
+      },
+      {
+        "name": "Jantar Mantar",
+        "image": "https://source.unsplash.com/300x200/?jantarmantar+jaipur",
+        "EstimatedcostFromStation": "₹20 - ₹100",
+        "weatherLocation": "Jaipur, India"
+      },
+      {
+        "name": "Nahargarh Fort",
+        "image": "https://source.unsplash.com/300x200/?nahargarhfort+jaipur",
+        "EstimatedcostFromStation": "₹50 - ₹150",
+        "weatherLocation": "Jaipur, India"
+      },
+      {
+        "name": "Albert Hall Museum",
+        "image": "https://source.unsplash.com/300x200/?alberthall+jaipur",
+        "EstimatedcostFromStation": "₹30 - ₹100",
+        "weatherLocation": "Jaipur, India"
+      }
+    ]
+  },
+  "Mumbai": {
+    "famousPlaces": [
+      {
+        "name": "Gateway of India",
+        "image": "https://source.unsplash.com/300x200/?gatewayofindia,mumbai",
+        "EstimatedcostFromStation": "₹50 - ₹150",
+        "weatherLocation": "Mumbai, India"
+      },
+      {
+        "name": "Marine Drive",
+        "image": "https://source.unsplash.com/300x200/?marinedrive,mumbai",
+        "EstimatedcostFromStation": "₹30 - ₹100",
+        "weatherLocation": "Mumbai, India"
+      },
+      {
+        "name": "Chhatrapati Shivaji Terminus",
+        "image": "https://source.unsplash.com/300x200/?cst,mumbai",
+        "EstimatedcostFromStation": "₹40 - ₹120",
+        "weatherLocation": "Mumbai, India"
+      },
+      {
+        "name": "Elephanta Caves",
+        "image": "https://source.unsplash.com/300x200/?elephantacaves,mumbai",
+        "EstimatedcostFromStation": "₹100 - ₹300",
+        "weatherLocation": "Mumbai, India"
+      },
+      {
+        "name": "Siddhivinayak Temple",
+        "image": "https://source.unsplash.com/300x200/?siddhivinayak+mumbai",
+        "EstimatedcostFromStation": "₹20 - ₹80",
+        "weatherLocation": "Mumbai, India"
+      },
+      {
+        "name": "Juhu Beach",
+        "image": "https://source.unsplash.com/300x200/?juhu+beach+mumbai",
+        "EstimatedcostFromStation": "₹10 - ₹50",
+        "weatherLocation": "Mumbai, India"
+      }
+    ]
+  },
+  "Bangalore": {
+  "famousPlaces": [
+    {
+      "name": "Lalbagh Botanical Garden",
+      "image": "https://source.unsplash.com/300x200/?lalbagh+bangalore",
+      "EstimatedcostFromStation": "₹20 - ₹100",
+      "weatherLocation": "Bangalore, India"
+    },
+    {
+      "name": "Bangalore Palace",
+      "image": "https://source.unsplash.com/300x200/?bangalore+palace",
+      "EstimatedcostFromStation": "₹50 - ₹200",
+      "weatherLocation": "Bangalore, India"
+    },
+    {
+      "name": "Cubbon Park",
+      "image": "https://source.unsplash.com/300x200/?cubbon+park",
+      "EstimatedcostFromStation": "₹10 - ₹50",
+      "weatherLocation": "Bangalore, India"
+    },
+    {
+      "name": "ISKCON Temple",
+      "image": "https://source.unsplash.com/300x200/?iskcon+temple",
+      "EstimatedcostFromStation": "₹30 - ₹150",
+      "weatherLocation": "Bangalore, India"
+    },
+    {
+        "name": "Vidhana Soudha",
+        "image": "https://source.unsplash.com/300x200/?vidhana+soudha",
+        "EstimatedcostFromStation": "₹20 - ₹80",
+        "weatherLocation": "Bangalore, India"
+      },
+      {
+        "name": "Tipu Sultan's Summer Palace",
+        "image": "https://source.unsplash.com/300x200/?tipusultan+palace",
+        "EstimatedcostFromStation": "₹30 - ₹120",
+        "weatherLocation": "Bangalore, India"
+      }
+  ]
+},
+  "Chennai": {
+    "famousPlaces": [
+      {
+        "name": "Marina Beach",
+        "image": "https://source.unsplash.com/300x200/?marinabeach,chennai",
+        "EstimatedcostFromStation": "₹20 - ₹80",
+        "weatherLocation": "Chennai, India"
+      },
+      {
+        "name": "Kapaleeshwarar Temple",
+        "image": "https://source.unsplash.com/300x200/?kapaleeshwarar,chennai",
+        "EstimatedcostFromStation": "₹10 - ₹50",
+        "weatherLocation": "Chennai, India"
+      },
+      {
+        "name": "Fort St. George",
+        "image": "https://source.unsplash.com/300x200/?fortstgeorge,chennai",
+        "EstimatedcostFromStation": "₹30 - ₹100",
+        "weatherLocation": "Chennai, India"
+      },
+      {
+        "name": "Santhome Cathedral",
+        "image": "https://source.unsplash.com/300x200/?santhome,chennai",
+        "EstimatedcostFromStation": "₹20 - ₹70",
+        "weatherLocation": "Chennai, India"
+      },
+      {
+        "name": "Guindy National Park",
+        "image": "https://source.unsplash.com/300x200/?guindy+park",
+        "EstimatedcostFromStation": "₹20 - ₹60",
+        "weatherLocation": "Chennai, India"
+      },
+      {
+        "name": "Valluvar Kottam",
+        "image": "https://source.unsplash.com/300x200/?valluvarkottam",
+        "EstimatedcostFromStation": "₹10 - ₹40",
+        "weatherLocation": "Chennai, India"
+      }
+    ]
+  },
+  "Kolkata": {
+    "famousPlaces": [
+      {
+        "name": "Victoria Memorial",
+        "image": "https://source.unsplash.com/300x200/?victoriamemorial,kolkata",
+        "EstimatedcostFromStation": "₹30 - ₹120",
+        "weatherLocation": "Kolkata, India"
+      },
+      {
+        "name": "Howrah Bridge",
+        "image": "https://source.unsplash.com/300x200/?howrahbridge,kolkata",
+        "EstimatedcostFromStation": "₹20 - ₹80",
+        "weatherLocation": "Kolkata, India"
+      },
+      {
+        "name": "Dakshineswar Kali Temple",
+        "image": "https://source.unsplash.com/300x200/?dakshineswar,kolkata",
+        "EstimatedcostFromStation": "₹40 - ₹150",
+        "weatherLocation": "Kolkata, India"
+      },
+      {
+        "name": "Indian Museum",
+        "image": "https://source.unsplash.com/300x200/?indianmuseum,kolkata",
+        "EstimatedcostFromStation": "₹20 - ₹70",
+        "weatherLocation": "Kolkata, India"
+      },
+      {
+      "name": "Science City",
+      "image": "https://source.unsplash.com/300x200/?sciencecity+kolkata",
+      "EstimatedcostFromStation": "₹30 - ₹100",
+      "weatherLocation": "Kolkata, India"
+      },
+      {
+      "name": "Belur Math",
+      "image": "https://source.unsplash.com/300x200/?belurmath+kolkata",
+      "EstimatedcostFromStation": "₹20 - ₹80",
+      "weatherLocation": "Kolkata, India"
+      }
+    ]
+  },
+  "Udaipur": {
+    "famousPlaces": [
+      {
+        "name": "City Palace",
+        "image": "https://source.unsplash.com/300x200/?citypalace,udaipur",
+        "EstimatedcostFromStation": "₹50 - ₹200",
+        "weatherLocation": "Udaipur, India"
+      },
+      {
+        "name": "Lake Pichola",
+        "image": "https://source.unsplash.com/300x200/?lakepichola,udaipur",
+        "EstimatedcostFromStation": "₹30 - ₹150",
+        "weatherLocation": "Udaipur, India"
+      },
+      {
+        "name": "Jag Mandir",
+        "image": "https://source.unsplash.com/300x200/?jagmandir,udaipur",
+        "EstimatedcostFromStation": "₹40 - ₹120",
+        "weatherLocation": "Udaipur, India"
+      },
+      {
+        "name": "Saheliyon ki Bari",
+        "image": "https://source.unsplash.com/300x200/?saheliyonki,udaipur",
+        "EstimatedcostFromStation": "₹20 - ₹80",
+        "weatherLocation": "Udaipur, India"
+      },
+      {
+      "name": "Fateh Sagar Lake",
+      "image": "https://source.unsplash.com/300x200/?fatehsagarlake+udaipur",
+      "EstimatedcostFromStation": "₹20 - ₹90",
+      "weatherLocation": "Udaipur, India"
+    },
+    {
+      "name": "Bagore Ki Haveli",
+      "image": "https://source.unsplash.com/300x200/?bagorekihaveli+udaipur",
+      "EstimatedcostFromStation": "₹30 - ₹120",
+      "weatherLocation": "Udaipur, India"
+    }
+    ]
+  },
+  
+  "Hyderabad": {
+    "famousPlaces": [
+      {
+        "name": "Charminar",
+        "image": "https://source.unsplash.com/300x200/?charminar,hyderabad",
+        "EstimatedcostFromStation": "₹30 - ₹150",
+        "weatherLocation": "Hyderabad, India"
+      },
+      {
+        "name": "Golconda Fort",
+        "image": "https://source.unsplash.com/300x200/?golconda,hyderabad",
+        "EstimatedcostFromStation": "₹50 - ₹200",
+        "weatherLocation": "Hyderabad, India"
+      },
+      {
+        "name": "Hussain Sagar Lake",
+        "image": "https://source.unsplash.com/300x200/?hussainsagar,hyderabad",
+        "EstimatedcostFromStation": "₹20 - ₹100",
+        "weatherLocation": "Hyderabad, India"
+      },
+      {
+        "name": "Salar Jung Museum",
+        "image": "https://source.unsplash.com/300x200/?salarjungmuseum,hyderabad",
+        "EstimatedcostFromStation": "₹30 - ₹120",
+        "weatherLocation": "Hyderabad, India"
+      },
+      {
+      "name": "Ramoji Film City",
+      "image": "https://source.unsplash.com/300x200/?ramojifilmcity+hyderabad",
+      "EstimatedcostFromStation": "₹100 - ₹300",
+      "weatherLocation": "Hyderabad, India"
+    },
+    {
+      "name": "Birla Mandir",
+      "image": "https://source.unsplash.com/300x200/?birlamandir+hyderabad",
+      "EstimatedcostFromStation": "₹20 - ₹80",
+      "weatherLocation": "Hyderabad, India"
+    }
+    ]
+  }
+}
+
+
