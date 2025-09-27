@@ -39,4 +39,15 @@ The app uses **HTML, CSS, and JavaScript**, and integrates the following APIs:
 
 ---
 
+## 📸 Output Results
+
+### 1️⃣ Homepage
+![Homepage](result.png)  
+*Displays city cards with descriptions and “Explore More” buttons.*
+
+### 2️⃣ Weather Search
+![Place Image and Weather Result](result2.png)  
+*Enter a city in the search bar and click “Check Weather” to view current weather conditions.*
+
+---
 
